@@ -1,0 +1,9 @@
+#!/bin/sh
+case "$1" in
+  start)
+    # Create the folder Snort defaults to, and link it to where the modules actually are
+    mkdir -p /usr/local/lib
+    ln -sf /usr/lib/daq /usr/local/lib/daq
+    ;;
+esac
+exit 0

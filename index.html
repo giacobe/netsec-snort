@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snort Lab</title>
+  <script>
+    window.NETSEC_LAB = {
+      title: "Snort Lab",
+      template: "../lab-template.html",
+      assetBase: "../",
+      md: "./snort.md",
+      guideTitle: "Investigation Guide",
+      visibleVm: {
+        label: "Snort IDS VM",
+        badge: "10.0.0.10 - DEFENDER",
+        bzimage: "./images/snort-bzImage",
+        initrd: "./images/snort-rootfs.cpio.gz"
+      },
+      hiddenVms: [
+        {
+          name: "attacker",
+          bzimage: "./images/attacker-bzImage",
+          initrd: "./images/attacker-rootfs.cpio.gz"
+        }
+      ]
+    };
+  </script>
+  <script src="../js/lab-loader.js?v=4" defer></script>
+</head>
+<body>
+  Loading Snort Lab...
+</body>
+</html>
