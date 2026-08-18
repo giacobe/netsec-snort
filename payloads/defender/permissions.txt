@@ -11,4 +11,4 @@
 /usr/bin/found                        f 0755 0 0 - - - - -
 /usr/bin/found.py                     f 4755 0 0 - - - - -
 /usr/bin/sys_health_chk.py            f 0755 0 0 - - - - -
-/usr/local/bin/snort                  f 0755 0 0 - - - - -
+/bin/snort                            f 0755 0 0 - - - - -

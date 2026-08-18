@@ -102,6 +102,11 @@ original filesystem paths and metadata as source material; any installation or
 bootstrapping step required to place them back under `/etc` and `/usr/bin` must
 remain an explicit part of the payload workflow rather than a baseline overlay.
 
+Drop-in script 03 replacements that add explicit rootfs-overlay support are
+provided under `buildroot-builder2-patch/`. With that patch installed, select a
+payload's `rootfs-overlay` directory and pass `--archive-dest /`; script 03 then
+performs the guest-specific merge while script 02 remains baseline-only.
+
 The duplicate static-IP scripts, initial attacker address conflict, UDP-only
 generator, and unimplemented `DELAY|5` behavior remain exactly as recovered,
 as requested. They should be corrected only when the guest images themselves
