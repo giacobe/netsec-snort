@@ -65,3 +65,6 @@ controlled configuration and overlay sources:
 
 See `ENCODING-AUDIT.md` for text that should be normalized when participant
 instructions move into the PolyLinux-style Markdown format.
+
+# This is based upon the original "Incident Response Lab" from Dhrupad Joshi
+available at `https://github.com/trigerman/IncidentResponseLab`
